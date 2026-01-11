@@ -1,0 +1,15 @@
+[package]
+name = "tinyi18n-rs"
+version = "0.1.0"
+edition = "2024"
+authors = ["Kailash Nadh <kailash@nadh.in>"]
+description = "A tiny Rust i18n library that loads JSON language maps (modeled after vue-i18n)"
+license = "MIT"
+repository = "https://github.com/knadh/tinyi18n-rs"
+readme = "README.md"
+keywords = ["i18n", "internationalization", "localization", "translation", "vue-i18n"]
+categories = ["internationalization", "localization"]
+
+[dependencies]
+serde_json = "1"
+regex = "1"
